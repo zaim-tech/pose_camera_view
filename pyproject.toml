@@ -1,0 +1,35 @@
+[project]
+name = "pose-camera-view"
+version = "0.1.0"
+description = "PoseCameraView control for Flet"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Flet contributors", email = "you@example.com" }
+]
+dependencies = [
+    "flet>=0.85.2",
+]
+
+[dependency-groups]
+dev = [
+    "mkdocs",
+    "mkdocs-material",
+    "mkdocstrings[python]"
+]
+
+[project.urls]
+Homepage = "https://mydomain.dev"
+Documentation = "https://github.com/MyGithubAccount/pose-camera-view"
+Repository = "https://github.com/MyGithubAccount/pose-camera-view"
+Issues = "https://github.com/MyGithubAccount/pose-camera-view/issues"
+
+[tool.setuptools.package-data]
+"flutter.flet_pose_camera_view" = ["**/*"]
+
+[tool.setuptools]
+license-files = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
